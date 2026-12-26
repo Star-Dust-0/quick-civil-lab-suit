@@ -1,23 +1,19 @@
 # Quick Civil Lab Suite
 
-A set of browser-based soil mechanics lab calculators for civil engineering work. Plain static HTML/CSS/JS - no build step.
+مجموعة حاسبات معمل ميكانيكا التربة، بتشتغل في المتصفح، لشغل الهندسة المدنية. HTML/CSS/JS ساكن، من غير خطوة بناء.
 
-Live: https://quick-civil-lab-suite.vercel.app/
+الموقع: [quick-civil-lab-suite.vercel.app](https://quick-civil-lab-suite.vercel.app/)
 
-## Tools
+## الأدوات
 
-- **index.html** - home / hub page
-- **atterberg.html** - Atterberg limits (LL/PL/PI)
-- **proctor.html** - Proctor compaction test
-- **sand_cone.html** - sand cone field density
-- **sieve.html** - sieve analysis / grain size distribution
-- **soil_class.html** - soil classification
-- **stress_test.html** - stress calculations
+- **index.html** — الصفحة الرئيسية / صفحة الأدوات
+- **atterberg.html** — حدود أتربرج (LL/PL/PI)
+- **proctor.html** — اختبار الدمك بروكتور
+- **sand_cone.html** — الكثافة الحقلية بمخروط الرمل
+- **sieve.html** — التحليل بالمناخل / توزيع الحبيبات
+- **soil_class.html** — تصنيف التربة
+- **stress_test.html** — حسابات الإجهادات
 
-## Deploying
-
-Static site: deploy the repo root as-is (Vercel project `quick-civil-lab-suit`, framework "Other", no build command). `CNAME` points at `quick-civil-lab-suite.vercel.app`.
-
-## License
+## الترخيص
 
 MIT
